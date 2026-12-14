@@ -29,8 +29,8 @@ Step 7: Save and run the application.
 ```
 /*
 Program to print the text “Hello World”.
-## Developed by: KAILASH KUMAR S
-## Registeration Number : 212223220041
+Developed by: KAILASH KUMAR S
+Registeration Number : 212223220041
 */
 ```
 ## MainActivity.Java
